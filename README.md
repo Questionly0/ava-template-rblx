@@ -2,7 +2,7 @@
 Ava template roblox game. Rokit, Wally, Rojo, Selene, Blink, Tink & More!
 
 ## Installation
-### Create Project
+### Create Directory
 ```bash
 mkdir cool-roblox-game
 cd cool-roblox-game
@@ -33,8 +33,15 @@ wally install
 ./blink.sh
 ```
 
+## Setting Up
 ### default.project.json
 ```json
 "name": "cool-roblox-game",
 "servePlaceIds": [00000],
+```
+
+## Run
+### Rojo
+```bash
+rojo serve
 ```

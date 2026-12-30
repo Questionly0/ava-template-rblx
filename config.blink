@@ -1,0 +1,8 @@
+option ClientOutput = "src/shared/Packages/Blink.lua"
+option ServerOutput = "src/sshared/SPackages/SBlink.lua"
+
+option FutureLibrary = "ReplicatedStorage.Packages.Future"
+
+option Casing = Pascal
+
+import "./src/shared/Networks/Component" as Component

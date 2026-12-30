@@ -1,0 +1,10 @@
+# Wally
+/Packages/
+/ServerPackages/
+
+# Rojo
+sourcemap.json
+
+# Blink
+Blink.luau
+SBlink.luau

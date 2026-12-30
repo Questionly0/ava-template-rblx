@@ -1,0 +1,16 @@
+{
+    "name": "Packages",
+
+    "tree": {
+        "$className": "Folder",
+        
+        "Tink": { "$path": "../src/shared/Packages/Tink.lua" },
+        "Blink": { "$path": "../src/shared/Packages/Blink.luau" },
+
+		"Trove": { "$path": "../Packages/_Index/sleitnick_trove@1.8.0/trove" },
+		"Signal": { "$path": "../Packages/_Index/sleitnick_signal@2.0.3/signal" },
+
+		"Future": { "$path": "../Packages/_Index/red-blox_future@1.0.1/future" },
+		"Spawn": { "$path": "../Packages/_Index/red-blox_spawn@1.1.0/spawn" }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "SPackages",
+
+    "tree": {
+        "$className": "Folder",
+        
+        "STink": { "$path": "../src/sshared/SPackages/STink.lua" },
+        "SBlink": { "$path": "../src/sshared/SPackages/SBlink.luau" },
+
+        "ProfileStore": { "$path": "../ServerPackages/_Index/lm-loleris_profilestore@1.0.3/profilestore" }
+    }
+}

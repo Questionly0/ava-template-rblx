@@ -1,0 +1,43 @@
+{
+    "name": "ava-template-rblx",
+    "servePlaceIds": null,
+
+    "globIgnorePaths": ["*.test.luau", "*.toml", "*.gitkeep"],
+
+    "tree": {
+        "$className": "DataModel",
+
+        "ServerScriptService": {
+            "server": { "$path": "src/server" }
+        },
+
+        "StarterPlayer": {
+            "StarterPlayerScripts": {
+                "client": { "$path": "src/client" }
+            }
+        },
+
+        "ReplicatedStorage": {
+            "Packages": { "$path": "Projects/packages.project.json" },
+        
+            "Assets": { "$path": "src/shared/Assets" },
+            "Instances": { "$path": "src/shared/Instances" },
+
+            "Modules": { "$path": "src/shared/Modules" },
+            "Configs": { "$path": "src/shared/Configs" },
+            "Topics": { "$path": "src/shared/Topics" }
+        },
+
+        "ServerStorage": {
+            "SPackages": { "$path": "Projects/spackages.project.json" },
+
+            "SAssets": { "$path": "src/sshared/SAssets" },
+            "SInstances": { "$path": "src/sshared/SInstances" },
+
+            "SModules": { "$path": "src/sshared/SModules" },
+            "SConfigs": { "$path": "src/sshared/SConfigs" },
+            "STopics": { "$path": "src/sshared/STopics" }
+        }
+
+    }
+}

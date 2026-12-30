@@ -1,0 +1,10 @@
+event PlayerComponentsLoadedE {
+    From: Client,
+    Type: Reliable,
+    Call: SingleAsync,
+}
+
+function TagsF {
+    Yield: Future,
+    Return: string[]
+}

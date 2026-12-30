@@ -2,22 +2,39 @@
 Ava template roblox game. Rokit, Wally, Rojo, Selene, Blink, Tink & More!
 
 ## Installation
-### Set Git
+### Create Project
 ```bash
-git clone ...
-cd ava-template-rblx
+mkdir cool-roblox-game
+cd cool-roblox-game
+```
 
+### Git
+```bash
+git clone git@github.com:Questionly0/ava-template-rblx.git .
+```
+
+```bash
 rm -rf .git
 git init
 ```
 
-### default.project.json
-```json
-"name": "PROJECT_NAME_HERE",
-"servePlaceIds": [00000],
+### Rokit
+```bash
+rokit install
+```
+
+### Wally
+```bash
+wally install
 ```
 
 ### Blink
-```
+```bash
 ./blink.sh
+```
+
+### default.project.json
+```json
+"name": "cool-roblox-game",
+"servePlaceIds": [00000],
 ```
